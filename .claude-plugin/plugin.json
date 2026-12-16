@@ -1,0 +1,20 @@
+{
+  "name": "linguistics-research",
+  "version": "0.4.0",
+  "license": "MIT",
+  "author": {
+    "name": "Massimiliano Canzi",
+    "url": "https://github.com/mcanzi"
+  },
+  "keywords": [
+    "linguistics",
+    "reproducibility",
+    "research",
+    "phonetics",
+    "fieldwork",
+    "psycholinguistics"
+  ],
+  "repository": "https://github.com/mcanzi/linguistics-research",
+  "homepage": "https://github.com/mcanzi/linguistics-research",
+  "description": "Guide linguists through study design, annotation, phonetics, statistics, reproducibility and manuscript review. Use for research questions, data handling and analytic decisions."
+}
