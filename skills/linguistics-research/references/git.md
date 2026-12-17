@@ -30,8 +30,8 @@ identifiers and large files before committing ([privacy.md](privacy.md)).
 
 ## What the agent does on its own
 
-The agent may look (`status`, `diff`, `log`, `show`) and stage files. It commits after the researcher agrees and
-pushes only when they ask. Commands that can discard or rewrite work include `push --force`,
+The agent may look (`status`, `diff`, `log`, `show`) and stage files. It commits after the researcher agrees.
+Commands that can discard or rewrite work include `push --force`,
 `reset --hard`, `clean -f`, `checkout` or `restore` of changed files, `branch -D`, `rebase`, `commit --amend`,
 `stash drop`, `stash clear`, `filter-branch` and `filter-repo`. Explain what these commands can do.
 If the project needs one, have the researcher run it.
@@ -58,8 +58,8 @@ other research data, for example to the institution's storage.
 
 A remote is a copy of the repository on a server. Ask which host the institution recommends for research. Some
 universities run their own GitLab. A remote starts private and is made public when the researcher decides, often
-at submission. After the researcher agrees, create an empty private repository on the host and connect the
-project to it.
+at submission. These examples show how the researcher can connect a project to a remote and push the
+first commit. The first example assumes the researcher has created an empty private repository on the host.
 
 ```sh
 git remote add origin https://gitlab.example.org/group/vowel-study.git
