@@ -3,21 +3,15 @@
 Use this skill to plan a linguistics study, evaluate an analysis or review a manuscript.
 This edition includes research guides without scripts. You can use them without giving an agent access
 to your project folder. Use simulated examples when the original data must stay private.
-The guides show how to install software and upload files. You review the examples and run the
-commands yourself. The skill leaves your agent's memory settings unchanged.
+You review the commands in the guides and run them yourself. The skill does not change what your agent
+remembers.
 
 | Repository | Contents |
 |---|---|
 | [linguistics-research](https://github.com/mcanzi/linguistics-research) | Research guides for planning studies, making analytic decisions and reviewing results. You keep the records and run the checks yourself. |
-| [linguistics-agents](https://github.com/mcanzi/linguistics-agents) | The same guidance plus project setup, optional hooks, session logs, reproducible examples and scripts to check and archive a study. |
+| [linguistics-agents](https://github.com/mcanzi/linguistics-agents) | The same guidance plus project setup, optional checks of the agent's commands, session logs, reproducible examples and scripts to check and archive a study. |
 
 Choose one edition. The skills are named after their repositories.
-
-## Installation
-
-The full edition already includes these guides. To install the guides alone, download and extract this
-repository. Copy `skills/linguistics-research` to your agent's skills folder. For Claude Code, use
-`~/.claude/skills/`.
 
 ## Example requests
 

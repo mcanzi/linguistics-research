@@ -129,12 +129,12 @@ All numbers come from inline code ([reproducibility.md](reproducibility.md)), ro
 ## Sources
 
 - Brysbaert, M., & Stevens, M. (2018). Power analysis and effect size in mixed effects models: A tutorial. *Journal
-  of Cognition*, 1(1), 9. <https://doi.org/10.5334/joc.10>
+  of Cognition*, 1(1), 9. [https://doi.org/10.5334/joc.10](https://doi.org/10.5334/joc.10)
 - Bates, D., Maechler, M., Bolker, B., & Walker, S. lme4: Assessing convergence for fitted models (`?convergence`).
-  <https://rdrr.io/cran/lme4/man/convergence.html>
+  [https://rdrr.io/cran/lme4/man/convergence.html](https://rdrr.io/cran/lme4/man/convergence.html)
 - Matuschek, H., Kliegl, R., Vasishth, S., Baayen, H., & Bates, D. (2017). Balancing Type I error and power in linear
-  mixed models. *Journal of Memory and Language*, 94, 305–315. <https://doi.org/10.1016/j.jml.2017.01.001>
+  mixed models. *Journal of Memory and Language*, 94, 305–315. [https://doi.org/10.1016/j.jml.2017.01.001](https://doi.org/10.1016/j.jml.2017.01.001)
 - Meteyard, L., & Davies, R. A. I. (2020). Best practice guidance for linear mixed-effects models in psychological
-  science. *Journal of Memory and Language*, 112, 104092. <https://doi.org/10.1016/j.jml.2020.104092>
+  science. *Journal of Memory and Language*, 112, 104092. [https://doi.org/10.1016/j.jml.2020.104092](https://doi.org/10.1016/j.jml.2020.104092)
 - Roettger, T. B. (2019). Researcher degrees of freedom in phonetic research. *Laboratory Phonology*, 10(1), 1.
-  <https://doi.org/10.5334/labphon.147>
+  [https://doi.org/10.5334/labphon.147](https://doi.org/10.5334/labphon.147)

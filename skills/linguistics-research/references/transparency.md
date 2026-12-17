@@ -36,10 +36,9 @@ it. Adapt the following example to the actual record.
 
 ## Transcripts
 
-Claude Code stores local transcripts in `~/.claude/projects/`, Codex in `~/.codex/sessions/` and Posit Assistant in
-`~/.posit/assistant/workspaces/`. Transcripts may include personal data from files or command output. They stay private
-unless the researcher decides otherwise. Claude Code deletes transcripts after 30 days by default. A researcher who
-wants to keep them sets `cleanupPeriodDays` in `~/.claude/settings.json` to a larger number.
+Coding tools such as Claude Code, Codex and Posit Assistant keep a transcript of each session on the researcher's
+computer. Transcripts may include personal data from files or command output. They stay private unless the researcher
+decides otherwise.
 
 ## What the agent says about its own work
 
@@ -49,8 +48,8 @@ output, and when a step was skipped. Write it in the final report of the session
 ## Sources
 
 - Association for Computational Linguistics. ACL policy on publication ethics.
-  <https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics>
+  [https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics](https://www.aclweb.org/adminwiki/index.php/ACL_Policy_on_Publication_Ethics)
 - Association for Computational Linguistics (2023). ACL 2023 policy on AI writing assistance.
-  <https://2023.aclweb.org/blog/ACL-2023-policy/>
+  [https://2023.aclweb.org/blog/ACL-2023-policy/](https://2023.aclweb.org/blog/ACL-2023-policy/)
 - Springer Nature. Journal editorial policies: artificial intelligence, and AI use in manuscript preparation.
-  <https://www.springernature.com/gp/policies/editorial-policies>
+  [https://www.springernature.com/gp/policies/editorial-policies](https://www.springernature.com/gp/policies/editorial-policies)

@@ -14,7 +14,7 @@ commands in order and expected outputs with their units and tolerances. Use neut
 
 Inspect the commands, package sources and scripts before running anything. A temporary folder does
 not isolate code from the computer. Work on a copy. For unfamiliar code use a separate environment
-without credentials or access to personal files. Compare each new output with the original at the
+without signed-in accounts or access to personal files. Compare each new output with the original at the
 step that produced it. Check row order, units, numerical tolerances and figures. Record any mismatch.
 
 ## Archive and review
@@ -38,7 +38,7 @@ a fresh folder and check the results again. Use the [archiving guide](reproducib
 
 ## Independent usability trial
 
-Ask a linguist unfamiliar with the project to install the skill and complete a simulated study. Have a second
+Ask a linguist unfamiliar with the project to complete a simulated study with the skill. Have a second
 person reproduce the archive on a different computer. Record operating system, tool versions, steps requiring
 help and any mismatch. Have each person change one reference value in a disposable copy and locate the failed
 comparison. Record whether they can distinguish a successful execution from a matched result. Resolve failures

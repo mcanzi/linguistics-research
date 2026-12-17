@@ -54,7 +54,7 @@ the depositor. Examples are PARADISEC, ELAR, AILLA and The Language Archive. PAR
 - Include metadata with ISO 639-3 codes, dates as YYYY-MM-DD, and the role of each person (speaker, consultant,
   recorder, transcriber, translator).
 
-Only registered users can access primary records, and the depositor decides who may download files that are not
+Only registered users can access primary records, and the depositor decides who may obtain files that are not
 open. Cite archived data with the archive's identifier ([data.md](data.md)). Examples in a grammar or a paper cite
 the archived recording or text they come from, down to the time code, so that readers can check them in context, as
 far as the speakers' privacy allows (Berez-Kroeker et al. 2018).
@@ -76,12 +76,12 @@ every table. The Python package `pycldf` reads, writes and validates CLDF datase
 - Berez-Kroeker, A. L., Gawne, L., Kung, S. S., Kelly, B. F., Heston, T., Holton, G., Pulsifer, P., Beaver, D. I.,
   Chelliah, S., Dubinsky, S., Meier, R. P., Thieberger, N., Rice, K., & Woodbury, A. C. (2018). Reproducible
   research in linguistics: A position statement on data citation and attribution in our field. *Linguistics*,
-  56(1), 1–18. <https://doi.org/10.1515/ling-2017-0032>
+  56(1), 1–18. [https://doi.org/10.1515/ling-2017-0032](https://doi.org/10.1515/ling-2017-0032)
 - Carroll, S. R., Garba, I., Figueroa-Rodríguez, O. L., Holbrook, J., Lovett, R., Materechera, S., Parsons, M.,
   Raseroka, K., Rodriguez-Lonebear, D., Rowe, R., Sara, R., Walker, J. D., Anderson, J., & Hudson, M. (2020). The
-  CARE principles for Indigenous data governance. *Data Science Journal*, 19, 43. <https://doi.org/10.5334/dsj-2020-043>
-- The Language Archive. ELAN. <https://archive.mpi.nl/tla/elan>
-- Hammarström, H., Forkel, R., Haspelmath, M., & Bank, S. (Eds.). *Glottolog 5.4*. <https://glottolog.org>
-- SIL Global. ISO 639-3. <https://iso639-3.sil.org/about>
-- PARADISEC. Deposit, file formats, metadata and access conditions. <https://www.paradisec.org.au/deposit/>
-- Cross-Linguistic Data Formats. <https://cldf.clld.org/>
+  CARE principles for Indigenous data governance. *Data Science Journal*, 19, 43. [https://doi.org/10.5334/dsj-2020-043](https://doi.org/10.5334/dsj-2020-043)
+- The Language Archive. ELAN. [https://archive.mpi.nl/tla/elan](https://archive.mpi.nl/tla/elan)
+- Hammarström, H., Forkel, R., Haspelmath, M., & Bank, S. (Eds.). *Glottolog 5.4*. [https://glottolog.org](https://glottolog.org)
+- SIL Global. ISO 639-3. [https://iso639-3.sil.org/about](https://iso639-3.sil.org/about)
+- PARADISEC. Deposit, file formats, metadata and access conditions. [https://www.paradisec.org.au/deposit/](https://www.paradisec.org.au/deposit/)
+- Cross-Linguistic Data Formats. [https://cldf.clld.org/](https://cldf.clld.org/)

@@ -18,7 +18,6 @@ Never move raw data without their agreement.
 | `output/` | tables the code writes, and saved model fits |
 | `figures/` | figures the code draws |
 | `paper/` | the manuscript and its references |
-| `AGENTS.md` | instructions for coding agents, and the project's question, data, methods and people |
 | `decisions.md` | analytic decisions, with dates, reasons and who made them |
 | `ai_usage.csv` | the AI tools, versions and models used, one row per session |
 
@@ -53,12 +52,6 @@ The README says what the project is, who to contact, which software it needs, an
 every table and figure. Keep the instructions current whenever a step,
 a package or a data source changes.
 
-## AGENTS.md
-
-Fill in its Project section with the researcher. Include the question in one or two sentences, the data and whether they
-hold personal data, the main methods and packages, and the people who decide about the analysis. Keep this file short
-and move details into the README or `decisions.md`. Update it when the methods change.
-
 ## decisions.md
 
 Show the researcher the alternatives and their consequences. Record the date, choice, reason, approver,
@@ -67,4 +60,4 @@ registration, results already seen and relevant analysis or result ID. Show the 
 ## Sources
 
 - Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., & Teal, T. K. (2017). Good enough practices in
-  scientific computing. *PLOS Computational Biology*, 13(6), e1005510. <https://doi.org/10.1371/journal.pcbi.1005510>
+  scientific computing. *PLOS Computational Biology*, 13(6), e1005510. [https://doi.org/10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)

@@ -2,7 +2,7 @@
 
 ## Raw and derived data
 
-Raw data include recordings, experiment output, annotation files, corpus downloads and questionnaires. They go into
+Raw data include recordings, experiment output, annotation files, corpus exports and questionnaires. They go into
 `data/raw/`, which is read-only and kept out of Git, and they are never changed. When a raw file is wrong, tell the
 researcher. Correct it in code and record the reason in `decisions.md`.
 
@@ -106,10 +106,9 @@ the code that made the data, relative to the dictionary. If a column must contai
 
 For the example above, put both Parquet files beside the dictionary. Paths under `source` are relative
 to the dictionary. For CSV and TSV, omit the Parquet entries.
-In this example the researcher installs the tool and checks the dictionary and the data locally.
+In this example the researcher checks the dictionary and the data locally with the data-dict tool.
 
 ```sh
-uv tool install data-dict-yaml
 data-dict validate-spec data/data-dict.yaml
 data-dict validate-data data/data-dict.yaml
 data-dict render data/data-dict.yaml -o output/data-dict.html
@@ -162,17 +161,17 @@ needed when the data change over time without versions.
 - Berez-Kroeker, A. L., Gawne, L., Kung, S. S., Kelly, B. F., Heston, T., Holton, G., Pulsifer, P., Beaver, D. I.,
   Chelliah, S., Dubinsky, S., Meier, R. P., Thieberger, N., Rice, K., & Woodbury, A. C. (2018). Reproducible
   research in linguistics: A position statement on data citation and attribution in our field. *Linguistics*,
-  56(1), 1–18. <https://doi.org/10.1515/ling-2017-0032>
+  56(1), 1–18. [https://doi.org/10.1515/ling-2017-0032](https://doi.org/10.1515/ling-2017-0032)
 - Bochynska, A., Keeble, L., Halfacre, C., Casillas, J. V., Champagne, I.-A., Chen, K., Röthlisberger, M.,
   Buchanan, E. M., & Roettger, T. B. (2023). Reproducible research practices and transparency across linguistics.
-  *Glossa Psycholinguistics*, 2(1), 18. <https://doi.org/10.5070/G6011239>
+  *Glossa Psycholinguistics*, 2(1), 18. [https://doi.org/10.5070/G6011239](https://doi.org/10.5070/G6011239)
 - Berez-Kroeker, A. L., Andreassen, H. N., Gawne, L., Holton, G., Kung, S. S., Pulsifer, P., Collister, L. B., The Data
   Citation and Attribution in Linguistics Group, & the Linguistics Data Interest Group (2018). *The Austin Principles of
-  Data Citation in Linguistics* (Version 1.0). <https://site.uit.no/linguisticsdatacitation/austinprinciples/>
+  Data Citation in Linguistics* (Version 1.0). [https://site.uit.no/linguisticsdatacitation/austinprinciples/](https://site.uit.no/linguisticsdatacitation/austinprinciples/)
 - Andreassen, H. N., Berez-Kroeker, A. L., Collister, L., Conzett, P., Cox, C., De Smedt, K., McDonnell, B., &
   Research Data Alliance Linguistic Data Interest Group (2019). *Tromsø recommendations for citation of research
-  data in linguistics*. <https://doi.org/10.15497/rda00040>
-- data-dict: the data-dict.yaml specification, version 0.1.0 (`data-dict spec`). <https://data-dict.tidyverse.org/>
-- Csárdi, G., & Mühleisen, H. nanoparquet. <https://nanoparquet.r-lib.org/>
+  data in linguistics*. [https://doi.org/10.15497/rda00040](https://doi.org/10.15497/rda00040)
+- data-dict: the data-dict.yaml specification, version 0.1.0 (`data-dict spec`). [https://data-dict.tidyverse.org/](https://data-dict.tidyverse.org/)
+- Csárdi, G., & Mühleisen, H. nanoparquet. [https://nanoparquet.r-lib.org/](https://nanoparquet.r-lib.org/)
 - Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., & Teal, T. K. (2017). Good enough practices in
-  scientific computing. *PLOS Computational Biology*, 13(6), e1005510. <https://doi.org/10.1371/journal.pcbi.1005510>
+  scientific computing. *PLOS Computational Biology*, 13(6), e1005510. [https://doi.org/10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)

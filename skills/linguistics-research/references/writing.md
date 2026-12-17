@@ -70,7 +70,7 @@ Every paper written with AI tools says so, in the form the venue asks for ([tran
 - Berez-Kroeker, A. L., Gawne, L., Kung, S. S., Kelly, B. F., Heston, T., Holton, G., Pulsifer, P., Beaver, D. I.,
   Chelliah, S., Dubinsky, S., Meier, R. P., Thieberger, N., Rice, K., & Woodbury, A. C. (2018). Reproducible
   research in linguistics: A position statement on data citation and attribution in our field. *Linguistics*,
-  56(1), 1–18. <https://doi.org/10.1515/ling-2017-0032>
+  56(1), 1–18. [https://doi.org/10.1515/ling-2017-0032](https://doi.org/10.1515/ling-2017-0032)
 - Comrie, B., Haspelmath, M., & Bickel, B. (2015). *The Leipzig Glossing Rules. Conventions for interlinear
   morpheme-by-morpheme glosses* (last change 31 May 2015). Max Planck Institute for Evolutionary Anthropology.
-  <https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf>
+  [https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf](https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf)

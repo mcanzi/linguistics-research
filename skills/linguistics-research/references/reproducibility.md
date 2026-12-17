@@ -5,52 +5,18 @@ figure again from the raw data and the code. Reproducing them needs the same pac
 start to end without manual steps, and an archived copy of both. Package updates can change the results of the same
 model. Meteyard and Davies (2020) describe this problem for lme4.
 
-## R packages with renv
+## Package versions
 
-The R and Python commands below are examples for the researcher to run.
-Initialise the project once. After installing or updating packages, record the versions in the project
-library. The default snapshot can omit packages that renv cannot detect in the code.
-
-```r
-renv::init()
-renv::install("lme4")
-renv::snapshot(type = "all")
-renv::status()
-```
-
-On another computer, use `renv::restore()` to install the recorded versions.
-
-`renv.lock` records the R version, the repositories and the versions of the packages in the snapshot.
-Check that the lock file includes every package the analysis uses, including those loaded indirectly.
-Commit `renv.lock`,
-`.Rprofile`, `renv/settings.json` and `renv/activate.R`. renv keeps the library itself out of Git with its own
-`.gitignore`. renv does not install R itself, so the README names the R version, and `rig` can install several
-versions side by side.
-
-## Python packages with uv
-
-If an existing project lacks package metadata, create `pyproject.toml` and use uv to add the packages.
-
-```toml
-[project]
-name = "vowel-study"
-version = "0.1.0"
-requires-python = ">=3.11"
-dependencies = []
-```
-
-```sh
-uv add pandas praat-parselmouth
-```
-
-On another computer, run `uv sync --locked` to install the recorded versions. Commit `pyproject.toml` and `uv.lock`,
-never `.venv/`. `uv.lock` is not edited by hand.
+Record the package versions of the project in a lock file and commit it with the code, so that another computer
+can restore the same versions. Check that the lock file includes every package the analysis uses, including those
+loaded indirectly. The README names the version of R or Python that the analysis ran with.
+The commands in this guide are examples for the researcher to run.
 
 ## Other software
 
 Praat, the Montreal Forced Aligner, ELAN, PsychoPy and similar tools change their results between versions. The
-README lists each one with its version, and each script that calls one prints the version it used (`praat --version`,
-`conda list montreal-forced-aligner`).
+README lists each one with its version, and each script that calls one prints the version it used (for Praat,
+`praat --version`).
 
 ## Random numbers
 
@@ -113,7 +79,7 @@ or an email address. A record holds up to 100 files and 50 GB, and its DOI is re
 The second route archives releases. Zenodo archives each new release of a connected GitHub or GitLab repository
 and gives it a DOI. For a GitHub repository, the researcher takes these steps.
 
-1. Sign in at <https://zenodo.org> with GitHub and authorise Zenodo.
+1. Sign in at [https://zenodo.org](https://zenodo.org) with GitHub and authorise Zenodo.
 2. On Zenodo's GitHub page, switch the repository on. It has to be public and have a licence.
 3. Make a GitHub release. Zenodo archives it and gives it a DOI, and a new DOI for each later release.
 
@@ -127,16 +93,14 @@ and data under CC BY 4.0, but the consent forms, the data's sources and the rese
 ## Sources
 
 - Meteyard, L., & Davies, R. A. I. (2020). Best practice guidance for linear mixed-effects models in psychological
-  science. *Journal of Memory and Language*, 112, 104092. <https://doi.org/10.1016/j.jml.2020.104092>
-- Ushey, K., & Wickham, H. Introduction to renv. <https://rstudio.github.io/renv/articles/renv.html>
-- Astral. Working on projects (uv). <https://docs.astral.sh/uv/guides/projects/>
-- Posit. Managing execution (Quarto). <https://quarto.org/docs/projects/code-execution.html>
-- Citation File Format. <https://citation-file-format.github.io/>
-- Zenodo help. Creating a new upload. <https://help.zenodo.org/docs/deposit/create-new-upload/>
-- Zenodo help. Creating an account. <https://help.zenodo.org/docs/get-started/create-an-account/>
-- Zenodo help. Managing your quota. <https://help.zenodo.org/docs/deposit/manage-quota/>
-- Zenodo help. Enabling a repository. <https://help.zenodo.org/docs/vcs/enable-repository/>
+  science. *Journal of Memory and Language*, 112, 104092. [https://doi.org/10.1016/j.jml.2020.104092](https://doi.org/10.1016/j.jml.2020.104092)
+- Posit. Managing execution (Quarto). [https://quarto.org/docs/projects/code-execution.html](https://quarto.org/docs/projects/code-execution.html)
+- Citation File Format. [https://citation-file-format.github.io/](https://citation-file-format.github.io/)
+- Zenodo help. Creating a new upload. [https://help.zenodo.org/docs/deposit/create-new-upload/](https://help.zenodo.org/docs/deposit/create-new-upload/)
+- Zenodo help. Creating an account. [https://help.zenodo.org/docs/get-started/create-an-account/](https://help.zenodo.org/docs/get-started/create-an-account/)
+- Zenodo help. Managing your quota. [https://help.zenodo.org/docs/deposit/manage-quota/](https://help.zenodo.org/docs/deposit/manage-quota/)
+- Zenodo help. Enabling a repository. [https://help.zenodo.org/docs/vcs/enable-repository/](https://help.zenodo.org/docs/vcs/enable-repository/)
 - GitHub Docs. Referencing and citing content.
-  <https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content>
+  [https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
 - Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., & Teal, T. K. (2017). Good enough practices in
-  scientific computing. *PLOS Computational Biology*, 13(6), e1005510. <https://doi.org/10.1371/journal.pcbi.1005510>
+  scientific computing. *PLOS Computational Biology*, 13(6), e1005510. [https://doi.org/10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)

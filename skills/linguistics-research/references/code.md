@@ -17,12 +17,12 @@ Write the analysis so that a colleague in the field can follow it and the resear
   failed calculation look like a result.
 - Report convergence and singularity warnings to the researcher ([statistics.md](statistics.md)).
 - Use a second method after a failure only if the researcher requested it. Identify the method that ran.
-- Validate files, downloads and settings when reading them. For example, check a required column with
+- Validate input files and settings when reading them. For example, check a required column with
   `stopifnot("f1_hz" %in% names(tokens))`.
 
 ## Package interfaces
 
-Check each function and argument against the installed package version. In R use `?lmer` and
+Check each function and argument against the package version in use. In R use `?lmer` and
 `packageVersion("lme4")`. In Python use `help()` and `importlib.metadata.version("pandas")`.
 The same call can behave differently across versions.
 
@@ -47,6 +47,6 @@ Generate figures at the journal's requested width. Specify size and resolution, 
 ## Sources
 
 - Wickham, H. The tidyverse style guide: syntax (comments) and functions (comments).
-  <https://style.tidyverse.org/syntax.html#comments>
+  [https://style.tidyverse.org/syntax.html#comments](https://style.tidyverse.org/syntax.html#comments)
 - Wilson, G., Bryan, J., Cranston, K., Kitzes, J., Nederbragt, L., & Teal, T. K. (2017). Good enough practices in
-  scientific computing. *PLOS Computational Biology*, 13(6), e1005510. <https://doi.org/10.1371/journal.pcbi.1005510>
+  scientific computing. *PLOS Computational Biology*, 13(6), e1005510. [https://doi.org/10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)

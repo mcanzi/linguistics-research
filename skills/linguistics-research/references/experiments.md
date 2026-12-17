@@ -55,7 +55,7 @@ many participants had completed the study when relevant. Report each change in t
 For a Registered Report, a journal reviews the introduction and methods before data collection and can accept
 the paper in principle regardless of the results. Laboratory Phonology, Glossa Psycholinguistics and the Journal
 of Memory and Language were among the journals that offered them in 2023 (Bochynska et al. 2023), and the Center for
-Open Science keeps a list at <https://cos.io/rr>.
+Open Science keeps a list at [https://cos.io/rr](https://cos.io/rr).
 
 ## Participants and exclusions
 
@@ -83,16 +83,16 @@ advance or record them, with the software versions.
 ## Sources
 
 - de Leeuw, J. R., et al. jsPsych documentation: data and plugins.
-  <https://www.jspsych.org/latest/overview/data/>
+  [https://www.jspsych.org/latest/overview/data/](https://www.jspsych.org/latest/overview/data/)
 - Zehr, J., & Schwarz, F. (2018). PennController for Internet Based Experiments (IBEX).
-  <https://doi.org/10.17605/OSF.IO/MD832>
+  [https://doi.org/10.17605/OSF.IO/MD832](https://doi.org/10.17605/OSF.IO/MD832)
 - Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Delorme, A., & Oostenveld, R.
   (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography. *Scientific
-  Data*, 6, 103. <https://doi.org/10.1038/s41597-019-0104-8>
+  Data*, 6, 103. [https://doi.org/10.1038/s41597-019-0104-8](https://doi.org/10.1038/s41597-019-0104-8)
 - Bochynska, A., Keeble, L., Halfacre, C., Casillas, J. V., Champagne, I.-A., Chen, K., Röthlisberger, M.,
   Buchanan, E. M., & Roettger, T. B. (2023). Reproducible research practices and transparency across linguistics.
-  *Glossa Psycholinguistics*, 2(1), 18. <https://doi.org/10.5070/G6011239>
+  *Glossa Psycholinguistics*, 2(1), 18. [https://doi.org/10.5070/G6011239](https://doi.org/10.5070/G6011239)
 - Bridges, D., Pitiot, A., MacAskill, M. R., & Peirce, J. W. (2020). The timing mega-study: Comparing a range of
-  experiment generators, both lab-based and online. *PeerJ*, 8, e9414. <https://doi.org/10.7717/peerj.9414>
+  experiment generators, both lab-based and online. *PeerJ*, 8, e9414. [https://doi.org/10.7717/peerj.9414](https://doi.org/10.7717/peerj.9414)
 - Roettger, T. B. (2019). Researcher degrees of freedom in phonetic research. *Laboratory Phonology*, 10(1), 1.
-  <https://doi.org/10.5334/labphon.147>
+  [https://doi.org/10.5334/labphon.147](https://doi.org/10.5334/labphon.147)
