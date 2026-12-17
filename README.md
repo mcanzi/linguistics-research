@@ -11,7 +11,7 @@ commands yourself. The skill leaves your agent's memory settings unchanged.
 | [linguistics-research](https://github.com/mcanzi/linguistics-research) | Research guides for planning studies, making analytic decisions and reviewing results. You keep the records and run the checks yourself. |
 | [linguistics-agents](https://github.com/mcanzi/linguistics-agents) | The same guidance plus project setup, optional hooks, session logs, reproducible examples and scripts to check and archive a study. |
 
-Choose one edition. Both use the skill name `linguistics-research`.
+Choose one edition. The skills are named after their repositories.
 
 ## Installation
 

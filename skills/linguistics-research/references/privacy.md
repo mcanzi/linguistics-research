@@ -36,7 +36,12 @@ Outside the EU other laws apply. In every case the consent form and the ethics a
 ## How projects handle personal data
 
 - Keep personal data outside the agent session. The researcher runs the analysis locally and checks
-  the output for identifying information before sharing it.
+  the output for identifying information before sharing it. If the agent must have no access, work in a
+  separate environment without the real files. A folder name, read-only permissions and Git ignore rules
+  cannot enforce that separation.
+- Give the agent invented rows with the same column types. For example, ask it to count decimal commas by
+  lab. Check the script for file writes and network requests before running it. Review warnings, error messages
+  and small groups as well as the requested counts. Share only what the study permits.
 - The first script replaces every identifier with a project code (`P01`). The key that links codes to people stays
   outside Git, where the ethics approval says.
 - Derived data keep only what the analysis needs. Drop names, contact details, platform IDs, exact dates and free
