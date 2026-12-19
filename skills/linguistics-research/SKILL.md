@@ -3,7 +3,7 @@ name: linguistics-research
 description: Guide linguists through study design, annotation, phonetics, statistics, reproducibility and manuscript review. Use for research questions, data handling and analytic decisions.
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
   repository: https://github.com/mcanzi/linguistics-research
 ---
 
@@ -37,7 +37,12 @@ Keep planned and exploratory analyses separate.
 
 ## Daily work
 
-Before starting a task, read each guide that applies.
+Before starting a task, read each guide that applies. For methodological advice, check the
+full peer reviewed paper and cite the section, table or figure supporting the recommendation.
+Explain which design and population it covers. Distinguish an example setting from a tested
+recommendation. If sources disagree, explain the conditions of each comparison. If the full
+text is unavailable, give the researcher the citation and ask for a copy before using the claim.
+Use official documentation for technical details and identify project conventions separately.
 
 | Task | File |
 |---|---|
@@ -58,7 +63,10 @@ Before starting a task, read each guide that applies.
 | Git, remote copies and hosting | [git.md](references/git.md) |
 | Papers, abstracts, glossed examples, references | [writing.md](references/writing.md) |
 | Recordings, Praat, forced alignment, acoustic measures | [phonetics.md](references/phonetics.md) |
-| Experiments, online studies, eye tracking, EEG | [experiments.md](references/experiments.md) |
+| Experiments, reaction times, accuracy and online studies | [experiments.md](references/experiments.md) |
+| Eye tracking, reading measures and visual world studies | [eye_tracking.md](references/eye_tracking.md) |
+| Pupillometry, blinks and baseline correction | [pupillometry.md](references/pupillometry.md) |
+| EEG, ERP components, artefacts and EEG-BIDS | [eeg.md](references/eeg.md) |
 | Fieldwork, language documentation, archives, typology | [fieldwork.md](references/fieldwork.md) |
 
 ## Reporting evidence

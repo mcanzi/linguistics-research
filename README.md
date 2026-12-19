@@ -13,6 +13,10 @@ remembers.
 
 Choose one edition. The skills are named after their repositories.
 
+Both editions cover eye tracking, pupillometry and EEG, including ERP analysis. The guides
+link research decisions to methods papers. For example, the ERP guide explains how to choose
+electrodes and a time window for an N400 study.
+
 ## Example requests
 
 * “Two annotators disagree on syllable boundaries. How should I define a match and report agreement?”
