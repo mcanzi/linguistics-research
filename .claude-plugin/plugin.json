@@ -1,7 +1,7 @@
 {
   "icon": "./.claude-plugin/icon.png",
   "name": "linguistics-research",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "license": "MIT",
   "author": {
     "name": "Massimiliano Canzi",

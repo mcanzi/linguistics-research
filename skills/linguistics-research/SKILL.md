@@ -3,7 +3,7 @@ name: linguistics-research
 description: Guide linguists through study design, data handling, annotation, phonetics, statistics, reproducibility and manuscript review. Use for corpora, experiments, recordings, ratings, transcripts, eye tracking, EEG, interviews, multilingual text and model outputs, and for annotator agreement, mixed models, power, preregistration and replication.
 license: MIT
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
   repository: https://github.com/mcanzi/linguistics-research
 ---
 
