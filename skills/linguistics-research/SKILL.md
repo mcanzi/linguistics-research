@@ -3,7 +3,7 @@ name: linguistics-research
 description: Guide linguists through study design, data handling, annotation, phonetics, statistics, reproducibility and manuscript review. Use for corpora, experiments, recordings, ratings, transcripts, eye tracking, EEG, interviews, multilingual text and model outputs, and for annotator agreement, mixed models, power, preregistration and replication.
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.2.0"
   repository: https://github.com/mcanzi/linguistics-research
 ---
 
@@ -21,9 +21,10 @@ Ask what the researcher wants to find out and how far the study has progressed. 
 sampling frame and go through the points under “Before a new analysis” below. For an existing study, preserve its
 structure and past decisions. Use the [project layout](references/project.md) for a new study.
 
-Check the [privacy guidance](references/privacy.md) before requesting data. Treat anything shared with an
-agent as potentially visible to its provider. Keep recordings, identifying transcripts and participant
-identifiers out of the conversation. Ask for the column definitions and a simulated example when needed.
+Check the [privacy guidance](references/privacy.md) before requesting data. Start with column definitions
+and simulated examples. Keep personal data outside the conversation unless the researcher confirms the
+model runs on their computer and approves [local analysis](references/personal_data.md) for this session.
+This edition cannot check where requests go.
 Keep originals unchanged. Ask the researcher to review any material for sharing.
 
 ## Analytic decisions
@@ -55,7 +56,7 @@ findings.
 
 Settle these points before proposing a model or writing code. Look first in the data dictionary, the study plan,
 the recorded decisions and the existing code. Ask the researcher about the rest, one question at a time, and offer the
-answer you think most likely. For personal data work from the column definitions.
+answer you think most likely. For personal data start with the column definitions.
 
 1. What is one row, and which rows share a speaker, item, text, recording or language?
 2. Where do the values come from: an instrument, a participant's response, a human coder or a program?
